@@ -4,9 +4,9 @@
 
   * Golang (2027)
 
-  * API (2027)
+  * API (2027 - 2028)
 
-  * Agents (2027)
+  * Agents (2027 - 2028)
 
 ## Part 2: UI and Apps:
 
