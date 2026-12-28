@@ -10,7 +10,7 @@
 
 ## Part 2: UI and Apps:
 
-  * Kotlin & Compose Multiplatform (2028)
+  * Kotlin & Compose Multiplatform (2027 - 2028)
 
   * Jetpack Glimmer, Wear OS (2028)
 
