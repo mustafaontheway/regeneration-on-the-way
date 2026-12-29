@@ -1,16 +1,5 @@
-# Regeneration:
+# Reloading
 
-## Part 1: Logic:
+<img width="1024" height="1024" alt="kotlin" src="https://github.com/user-attachments/assets/a022b87c-0c8d-49e9-9c4c-afce98732474" />
 
-  * Golang (2027)
-
-  * API (2027 - 2028)
-
-  * Agents (2027 - 2028)
-
-## Part 2: UI and Apps:
-
-  * Kotlin & Compose Multiplatform (2027 - 2028)
-
-  * Jetpack Glimmer, Wear OS (2028)
 
