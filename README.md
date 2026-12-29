@@ -4,4 +4,8 @@
 
   * Supabase (2027)
 
-  * CMP, Ktor, KMP, Glimmer, WearOS (Not yet... Step by Step)
+  * Ktor & Coroutines (Required, but when?)
+
+  * Koog AI & Agents (Required, but when?)
+
+  * UI: Jetpack and its derivatives (When?)
