@@ -4,4 +4,4 @@
 
   * Supabase (2027)
 
-  * CMP, Backend, KMP, Glimmer, SQL (Step by Step)
+  * CMP, Ktor, KMP, Glimmer, WearOS (Not yet... Step by Step)
