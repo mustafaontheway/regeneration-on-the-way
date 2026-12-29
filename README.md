@@ -1,5 +1,7 @@
-# Reloading
+# Apps & Logic:
 
-<img width="1024" height="1024" alt="kotlin" src="https://github.com/user-attachments/assets/a022b87c-0c8d-49e9-9c4c-afce98732474" />
+  * Kotlin (2027)
 
+  * Supabase (2027)
 
+  * CMP, Backend, KMP, Glimmer, SQL (Step by Step)
