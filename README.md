@@ -4,7 +4,9 @@
 
   * Supabase (2027)
 
-  * Ktor & Coroutines (Required, but when?)
+  * Coroutines (2027)
+
+  * Ktor (Required, but when?)
 
   * Koog AI & Agents (Required, but when?)
 
