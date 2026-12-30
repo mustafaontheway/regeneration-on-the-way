@@ -6,7 +6,7 @@ fun main() {
     
     println(age1)
     
-    val age2 = ages.firstOrNull{ it > 90 }
+    val age2 = ages.firstOrNull { it > 90 }
     
     println(age2)
 }
