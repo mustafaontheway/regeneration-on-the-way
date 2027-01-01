@@ -6,8 +6,8 @@
 
   * Coroutines (2027)
 
-  * Ktor (Required, but when?)
+  * Kotlin Multiplatform (When?)
 
-  * Koog AI & Agents (Required, but when?)
+  * Koog AI & Agents (When?)
 
   * UI: Jetpack and its derivatives (When?)
